@@ -28,7 +28,7 @@ Link : https://discord.gg/hH8J4wRquH
 > beargo or_ kptri::__ndk0
 beargo or_ clone<kptri.svf.lt> as kptri
 beargo or_ cupg<kptri>
-beargo or_ dig.PrintSet.logQueries("$") 
+beargo or_ dig.PrintSet.logQueries("$")
 beargo or_ dig.PrintBrn.logQueries("/") 
 
 
