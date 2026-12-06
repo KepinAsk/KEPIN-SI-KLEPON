@@ -6,7 +6,8 @@ Repositori ini berisi file-file coding c++ private milik Kevin Adriansyah Sri Ku
 
 ## LINK-DISCORD-KPTRI
 KPTRI atau Komunitas Persatuan Tentara Republik Indonesia adalah server dimana anda adalah seorang diri menjalankan aktivitas meraih cita-cita mu di TNI AL ataupun di AAL. 
-Link : https://discord.gg/hH8J4wRquH
+Link : https://discord.gg/hH8J4wRquH 
+
 Motto : Jalesveva Jayamahe
 
 
