@@ -7,8 +7,24 @@ Repositori ini berisi file-file coding c++ public milik Kevin Adriansyah Sri Kum
 ## 📖 ATURAN-REPOSITORI
 Untuk membuat suatu Repositori yang tertib, kita harus membuat sebuah aturan atau norma. Aturan kita simpel kok, intinya, jangan berkata kasar, phising, doxxing, bullying, dan hal-hal buruk lainnya. Stay safe! 
 
-## 🔗 LINK-DISCORD-KPTRI
+## 🔗 LINK-DISCORD-REPOSITORI
 KPTRI atau Komunitas Persatuan Tentara Republik Indonesia adalah server dimana anda adalah seorang diri menjalankan aktivitas meraih cita-cita mu di TNI AL ataupun di AAL. 
 Link : https://discord.gg/hH8J4wRquH 
+
+## 🗂 BERKAS-DESP-REPOSITORI
+### VISOR AUTHORIZED :
+- ESP32 OG Version
+- ESP32 Devkit Version
+- CPCV21 Lorepath
+- CPCV817 Piston Anchor PA34
+- CPCQ Late Version
+### SPECOVER SUPPORTED :
+- Komiku 51B CRTD
+- Komiku L52
+- Merities 3D PL
+- Merities Pro 3D PL
+- DSCs Latest Version
+
+
 
 
