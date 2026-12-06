@@ -25,7 +25,10 @@ Link : https://discord.gg/hH8J4wRquH
 - Merities Pro 3D PL
 - DSCs Latest Version
 
->>> test
+> import qr/ isalpha r/
+> clone qr as queries_i
+> cupg qr
+
 
 
 
