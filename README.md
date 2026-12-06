@@ -25,9 +25,11 @@ Link : https://discord.gg/hH8J4wRquH
 - Merities Pro 3D PL
 - DSCs Latest Version
 
-> import qr/ isalpha r/
-> clone qr as queries_i
-> cupg qr
+> beargo or_ kptri::__ndk0
+beargo or_ clone<kptri.svf.lt> as kptri
+beargo or_ cupg<kptri>
+beargo or_ dig.PrintSet.logQueries("$") 
+beargo or_ dig.PrintBrn.logQueries("/") 
 
 
 
