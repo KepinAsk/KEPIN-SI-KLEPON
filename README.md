@@ -17,13 +17,15 @@ Link : https://discord.gg/hH8J4wRquH
 - ESP32 Devkit Version
 - CPCV21 Lorepath
 - CPCV817 Piston Anchor PA34
-- CPCQ Late Version
+- CPCQ Queries ersion
 ### SPECOVER SUPPORTED :
 - Komiku 51B CRTD
 - Komiku L52
 - Merities 3D PL
 - Merities Pro 3D PL
 - DSCs Latest Version
+
+>>> test
 
 
 
