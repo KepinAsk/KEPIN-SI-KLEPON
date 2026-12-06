@@ -1,5 +1,3 @@
-# SELAMAT DATANG DI KEPIN SI KLEPON! 🎓
-
 ## 🏠 DASHBOARD REPOSITORI
 Repositori ini bertemakan tentang coding bahasa c++, digunakan untuk pengingat, cadang files, gabut, dan juga dapat dimanfaatkan untuk penambah ilmu dunia pemrograman atau sarana pendidikan lewat GitHub! Have Fun! 
 
@@ -27,7 +25,9 @@ Link : https://discord.gg/hH8J4wRquH
 - Merities Pro 3D PL
 - DSCs Latest Version
 
-> beargo _or UI/b/impl("kptri") 
+> beargo _or UI/b/impl("kptri") <
+
+
 
 
 
