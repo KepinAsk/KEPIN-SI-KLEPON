@@ -2,7 +2,7 @@
 Repositori ini bertemakan tentang coding bahasa c++, digunakan untuk pengingat, cadang files, gabut, dan juga dapat dimanfaatkan untuk penambah ilmu dunia pemrograman atau sarana pendidikan lewat GitHub! Have Fun! 
 
 ## 🔎 KONTEN-REPOSITORI
-Repositori ini berisi file-file coding c++ public milik Kevin Adriansyah Sri Kumara alias saya sendiri. Repositori ini hanya bisa dilihat oleh saya, namun juga bila ada teman yang saya izinkan bisa melihat ini juga.
+Repositori ini berisi file-file coding c++ public milik Kevin Adriansyah Sri Kumara alias saya sendiri. Repositori ini hanyalah mengandung unsur pemrograman dan juga penggunaan device / perangkat lunak. 
 
 ## 📖 ATURAN-REPOSITORI
 Untuk membuat suatu Repositori yang tertib, kita harus membuat sebuah aturan atau norma. Aturan kita simpel kok, intinya, jangan berkata kasar, phising, doxxing, bullying, dan hal-hal buruk lainnya. Stay safe! 
@@ -15,7 +15,7 @@ Link : https://discord.gg/hH8J4wRquH
 ### VISOR AUTHORIZED :
 - ESP32 OG Version
 - ESP32 Devkit Version
-- CPCV21 Lorepath
+- CPCV21 Lorepath PA33
 - CPCV817 Piston Anchor PA34
 - CPCQ Queries ersion
 ### SPECOVER SUPPORTED :
@@ -25,7 +25,7 @@ Link : https://discord.gg/hH8J4wRquH
 - Merities Pro 3D PL
 - DSCs Latest Version
 
-> beargo _or UI/b/impl("kptri") <
+> beargo _or UI/b/impl("kptri") 
 
 
 
